@@ -1,0 +1,101 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+h1 { font-size: 2em; }
+h2 { font-size: 1.5em; }
+h3 { font-size: 1.17em; }
+h5 { font-size: .83em; }
+h6 { font-size: .75em; }
+
+h1 {
+    text-align: center;
+}
+
+form {
+    margin: 2em;
+}
+
+aside {
+    position: absolute;
+    right: 2em;
+    top: 2em;
+}
+
+figure > svg {
+    width: 70%;
+    height: 16rem;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 1rem;
+    border: 1px solid black;
+}
+
+input.invalid {
+    color: red;
+    border-color: red;
+}
+label.invalid {
+    color: red;
+    font-size: 0.7rem;
+}
+
+li.important {
+    font-weight: bold;
+}
+
+@media (min-width: 858px) {
+    html {
+        font-size: 12px;
+    }
+}
+ 
+@media (min-width: 780px) {
+    html {
+        font-size: 11px;
+    }
+}
+ 
+@media (min-width: 702px) {
+    html {
+        font-size: 10px;
+    }
+}
+ 
+@media (min-width: 624px) {
+    html {
+        font-size: 9px;
+    }
+}
+ 
+@media (max-width: 623px) {
+    html {
+        font-size: 8px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    form {
+        width: 100%;
+        text-align: center;
+        font-size: ;
+    }
+    aside {
+        display: block;
+        position: static;
+    }
+    aside > h3 {
+        margin-left: 1rem;
+    }
+    figure > svg {
+/*        transform: rotate(90deg);*/
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+        width: 100%;
+    }
+}

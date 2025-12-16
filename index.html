@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>Game Time Divider</h1>
+    <form>
+        <p>
+            <label for="gameLength">Game Length (minutes)</label>
+             <br>
+            <input id="gameLength" type="number" name="gameLength" onchange="calculate();" value="60">
+        </p>
+        <p>
+            <label for="outfieldPlayersInGame">Outfield players at any one time</label>
+             <br>
+            <input id="outfieldPlayersInGame" type="number" name="outfieldPlayersInGame" min="1" onchange="calculate();" value="6">
+        </p>
+        <p>
+            <label for="outfieldPlayersOnTeam">Total outfield players wanting to play</label>
+             <br>
+            <input id="outfieldPlayersOnTeam" type="number" name="outfieldPlayersOnTeam" min="1" onchange="calculate();" value="10">
+        </p>
+        <p>
+            <label for="subTime">Time between substitutions (minutes)</label>
+            <br>
+            <input id="subTime" type="number" name="subTime" min="1" onchange="calculate();" value="10">
+            <br>
+            <label id="subTimeError" for="subTime" class="invalid"></label>
+        </p>
+    </form>
+    <aside>
+        <h3>Calculations</h3>
+        <ol id="calculationList"></ol>
+    </aside>
+    <figure>
+        <svg id="substitutionTimeline"></svg>
+    </figure>
+    <script type="text/javascript" src="calculations.js">
+    </script>
+</body>
+</html>
